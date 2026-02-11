@@ -20,9 +20,10 @@ const Execution = () => {
 
       <section className="content-container">
         <motion.div className="header-text" initial="hidden" whileInView="visible" variants={fadeInUp}>
-          <h2 className="main-title">Where strategy becomes reality.</h2>
+          <h2 className="main-title">Where strategy becomes reality — fully connected and fully controlled.</h2>
           <p className="main-subtitle">
-            All execution systems operate as one intelligent platform, not disconnected tools.
+            This is where ArchieTech is already live and delivering value today.
+All execution systems operate as one intelligent platform, not disconnected tools.
           </p>
         </motion.div>
 
@@ -44,9 +45,10 @@ const Execution = () => {
             <h3>What Archie Achieves</h3>
             <ul className="feature-list">
               <li>Detailed costing, estimating, and budget control</li>
-              <li>BOQs, contracts, and procurement workflows</li>
-              <li>Construction planning and progress tracking</li>
-              <li>Real-time visibility into cost movements and risks</li>
+              <li>BOQs, contracts, scopes of work, and procurement workflows</li>
+              <li>Construction planning, scheduling, and progress tracking</li>
+              <li>Real-time visibility into cost movements, variations, and risks</li>
+              <li>Centralised data across commercial, project, and delivery teams</li>
             </ul>
           </div>
         </div>
@@ -54,7 +56,7 @@ const Execution = () => {
         <div className="bottom-cta-section">
           <div className="outcome-box-wide">
             <span className="label">Outcome</span>
-            <p>Projects are delivered with clarity, accountability, and margin control.</p>
+            <p>Projects are delivered with clarity, accountability, and margin control, reducing leakage, delays, and surprises.</p>
           </div>
 
           <button 

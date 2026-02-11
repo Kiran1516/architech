@@ -2,7 +2,7 @@
   background-color: #000;
   color: #fff;
   min-height: 100vh;
-  padding-top: 250px; /* Reduced from 250px to bring content into better view */
+  padding-top: 250px; 
   padding-bottom: 10px;
   display: flex;
   flex-direction: column;

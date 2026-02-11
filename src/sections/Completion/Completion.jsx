@@ -29,10 +29,9 @@ const Completion = () => {
           viewport={{ once: true }}
           variants={fadeInUp}
         >
-          <h2 className="main-title">Close the loop on development performance.</h2>
+          <h2 className="main-title">Projects don’t end at handover — intelligence shouldn’t either.</h2>
           <p className="main-subtitle">
-            Finalize projects with precision and turn every data point from the 
-            construction phase into intelligence for your next acquisition.
+            Archie stays active after completion, ensuring accountability, learning, and long-term value.
           </p>
         </motion.div>
 
@@ -55,10 +54,11 @@ const Completion = () => {
               whileInView="visible"
               variants={{ visible: { transition: { staggerChildren: 0.1 } } }}
             >
-              <motion.li variants={fadeInUp}>Handover & close-out management</motion.li>
-              <motion.li variants={fadeInUp}>Defects & DLP tracking</motion.li>
-              <motion.li variants={fadeInUp}>Performance analytics</motion.li>
-              <motion.li variants={fadeInUp}>Continuous improvement loops</motion.li>
+              <motion.li variants={fadeInUp}>Structured handover and close-out management</motion.li>
+              <motion.li variants={fadeInUp}>Defects tracking and defects liability period (DLP) oversight</motion.li>
+              <motion.li variants={fadeInUp}>HR and team performance analytics</motion.li>
+              <motion.li variants={fadeInUp}>Identification of delivery bottlenecks and best practices</motion.li>
+              <motion.li variants={fadeInUp}>Feedback loops that improve future projects automatically</motion.li>
             </motion.ul>
           </div>
         </div>
@@ -73,8 +73,7 @@ const Completion = () => {
           >
             <span className="label">Outcome</span>
             <p>
-              Transition seamlessly from construction to operation while 
-              capturing the critical insights needed to optimize future project margins.
+              Every completed project becomes data for the next one, creating a continuously improving development engine.
             </p>
           </motion.div>
 

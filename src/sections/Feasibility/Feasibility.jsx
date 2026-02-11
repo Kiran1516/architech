@@ -38,8 +38,7 @@ const Feasibility = () => {
             Turn opportunities into confident investment decisions.
           </motion.h2>
           <motion.p className="main-subtitle" variants={fadeInUp}>
-            Instantly run complex financial models and stress-test scenarios to 
-            validate the commercial viability of any site in seconds.
+            Once a site is identified, Archie transforms raw data into clear financial and risk insights — in minutes, not weeks.
           </motion.p>
         </motion.div>
 
@@ -62,10 +61,11 @@ const Feasibility = () => {
               whileInView="visible"
               variants={{ visible: { transition: { staggerChildren: 0.1 } } }}
             >
-              <motion.li variants={fadeInUp}>Generates automated feasibility models with instant calculations</motion.li>
-              <motion.li variants={fadeInUp}>Projects detailed cost, revenue, and margin expectations</motion.li>
-              <motion.li variants={fadeInUp}>Performs risk and sensitivity analysis for various market conditions</motion.li>
-              <motion.li variants={fadeInUp}>Produces professional, investment-ready reports for stakeholders</motion.li>
+              <motion.li variants={fadeInUp}>Automated feasibility and development models</motion.li>
+              <motion.li variants={fadeInUp}>Cost, revenue, and margin projections</motion.li>
+              <motion.li variants={fadeInUp}>Risk and sensitivity analysis across multiple scenarios</motion.li>
+              <motion.li variants={fadeInUp}>Comparisons with historical projects and outcomes</motion.li>
+              <motion.li variants={fadeInUp}>Investment-ready reports for partners, lenders, and committees</motion.li>
             </motion.ul>
           </div>
         </div>
@@ -80,8 +80,7 @@ const Feasibility = () => {
           >
             <span className="label">Outcome</span>
             <p>
-              Eliminate guesswork and manual spreadsheets, moving from raw data 
-              to bankable investment intelligence with total precision.
+              Faster decisions, fewer spreadsheet errors, and confidence that projects stack up before capital is committed.
             </p>
           </motion.div>
 
