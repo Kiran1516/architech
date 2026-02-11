@@ -1,0 +1,145 @@
+.page-wrapper {
+  background-color: #000;
+  color: #fff;
+  min-height: 100vh;
+  padding-top: 250px; /* Reduced from 250px to bring content into better view */
+  padding-bottom: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 90px;
+  
+}
+
+
+
+/* Header Styling */
+.header-text {
+  text-align: center;
+  max-width: 900px;
+  margin: 0 auto 200px auto;
+}
+
+.main-title {
+  font-size: 48px; /* Slightly larger for impact */
+  margin-bottom: 20px;
+  font-weight: 700;
+  letter-spacing: -1px;
+}
+
+.main-subtitle {
+  font-size: 19px;
+  color: #aaa;
+  line-height: 1.6;
+}
+
+/* Middle Grid: Landscape Image Left, Balanced Text Right */
+.discovery-grid {
+  display: flex;
+  flex-direction: row; 
+  align-items: center; /* Vertically centers the text block against the image */
+  justify-content: center;
+  gap: 60px; /* Adjust this to move text closer or further from image */
+  width: 100%;
+  max-width: 1300px;
+  margin: 120px auto;
+}
+
+/* LANDSCAPE RECTANGLE IMAGE */
+.image-frame {
+  flex: 1.9; /* Image takes up more horizontal space */
+  height: 488px;
+  background-image: url("../../assets/Site-Discovery.png");
+  background-size: cover;
+  background-position: left;
+  border-radius: 0; /* Sharp corners for professional rectangle look */
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  
+}
+
+.achievements-content {
+  flex: 1.8; /* Text takes up the remaining side-by-side space */
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* Vertically centers text relative to image height */
+  text-align: left; /* Clean professional alignment */
+  padding: 0;
+  background: rgba(255, 255, 255, 0.02); /* Subtle frame for the text */
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.achievements-content h3 {
+  font-size: 2.2rem;
+  margin-bottom: 25px;
+  color: #fff;
+}
+
+/* Updated List to fill the space equally */
+.feature-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.feature-list li {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-bottom: 20px;
+  color: #ccc;
+  padding-left: 25px;
+  position: relative; /* Space for the bullet */
+}
+
+.feature-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 10px;
+  width: 6px;
+  height: 6px;
+  background: #fff;
+  border-radius: 50%;
+  box-shadow: 0 0 8px rgba(255, 255, 255, 0.4);
+}
+
+/* Bottom Outcome Box */
+.outcome-box-wide {
+  align-self: center;
+  width: 100%;
+  max-width: 800px;
+  background: rgba(255, 255, 255, 0.03);
+  padding: 35px;
+  border-radius: 4px; /* Matches the sharp rectangle theme */
+  border: 1px solid #222;
+  text-align: center;
+  backdrop-filter: blur(10px);
+}
+
+.outcome-box-wide .label {
+  display: block;
+  font-size: 11px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: #888;
+  margin-bottom: 15px;
+}
+
+/* Button Styling */
+.get-access-btn {
+  background-color: #fff;
+  color: #000;
+  border: none;
+  padding: 16px 40px;
+  font-size: 15px;
+  font-weight: 700;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.get-access-btn:hover {
+  background-color: #f0f0f0;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(255, 255, 255, 0.1);
+}

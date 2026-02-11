@@ -1,0 +1,105 @@
+.feasibility {
+  min-height: 170vh;
+  display: flex;
+  align-items: center;      /* vertical center */
+  justify-content: center;  /* horizontal center */
+
+  text-align: center;
+  padding-top: 40px;
+
+  background-image: url("../../assets//Feasibility.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  color: #fff;
+  position: relative;
+}
+
+/* overlay for readability */
+.feasibility::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  z-index: 0;
+}
+
+.feasibility .container {
+  position: relative;
+  z-index: 1;
+}
+
+/* header */
+.section-index {
+  display: block;
+  font-size: 0.9rem;
+  letter-spacing: 2px;
+  opacity: 0.7;
+  margin-bottom: 12px;
+}
+
+.section-header {
+  max-width: 900px;
+  margin-bottom: 60px;
+}
+
+.section-sub {
+  margin-top: 10px;
+  opacity: 0.85;
+}
+
+/* content */
+.intro-text {
+  max-width: 850px;
+  margin-bottom: 60px;
+  margin-top: -190px;
+  opacity: 0.9;
+  
+}
+
+.feature-list {
+  padding-left: 20px;
+  margin-bottom: 50px;
+}
+
+.feature-list li {
+  margin-top: 10px;
+  margin-bottom: 14px;
+  line-height: 1.6;
+}
+
+.outcome-box {
+  padding: 26px 30px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(6px);
+}
+/* Center the entire header block */
+.header-text {
+  text-align: center;
+  max-width: 900px;
+  margin: 0 auto 200px auto; /* 100px provides the space between title and image */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-left: 290px;
+  
+}
+
+.main-title {
+  font-size: 42px;
+  margin-top: -68px;
+  margin-bottom: 64px;
+  font-weight: 700;
+  line-height: 1.2;
+  width: 100%;
+}
+
+.main-subtitle {
+  font-size: 20px;
+  color: #aaa;
+  max-width: 750px; /* Limits width so text looks better centered */
+  line-height: 1.6;
+ 
+}

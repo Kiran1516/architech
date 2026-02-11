@@ -1,0 +1,87 @@
+/* Ensure the page wrapper is just a standard container, no background image here */
+.page-wrapper {
+  background: #000; /* Or your dark theme color */
+  min-height: 100vh;
+  color: #fff;
+}
+
+.content-container {
+  padding: 80px 40px;
+}
+
+/* THE GRID STRUCTURE */
+.discovery-grid {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px; /* Space kam kar di taaki gap na dikhe */
+  margin: 40px 0;
+  width: 100%;
+  max-width: 1400px;
+}
+
+/* THE IMAGE FRAME - This is where the specific image goes */
+.completion-image-unique {
+  flex: 2; /* Image ko text se double space di hai */
+  height: 600px; /* Height badha di taaki khali na lage */
+  width: 100%;
+  border-radius: 20px;
+  background-image: url("../../assets/Completion.png") !important;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+}
+
+.achievements-content {
+  flex: 1; /* Text thoda compact rahega side mein */
+  text-align: left;
+  padding-right: 20px;
+}
+
+.achievements-content h3 {
+  font-size: 2.2rem;
+  margin-bottom: 25px;
+  color: #fff;
+  font-weight: 700;
+}
+
+.feature-list {
+  list-style: none;
+  padding: 0;
+}
+
+.feature-list li {
+  font-size: 1.2rem;
+  margin-bottom: 22px;
+  line-height: 1.5;
+  opacity: 0.9;
+}
+
+/* Adding back the bullet point effect */
+.feature-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 10px;
+  width: 6px;
+  height: 6px;
+  background: #fff;
+  border-radius: 50%;
+}
+
+.outcome-box-wide {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 30px;
+  border-radius: 15px;
+  margin-bottom: 30px;
+  border-left: 4px solid #fff;
+}
+
+.bottom-cta-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 40px;
+}

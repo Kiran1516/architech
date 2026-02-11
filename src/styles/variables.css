@@ -1,0 +1,11 @@
+:root {
+  --bg-dark: #000000;
+  --bg-card: #0a0a0a;
+  --text-primary: rgba(255, 255, 255, 0.9);
+  --text-secondary: rgba(255, 255, 255, 0.6);
+  --accent-blue: #3444da;
+  --accent-glow: #6d7cff;
+  --border-color: rgba(255, 255, 255, 0.1);
+  --nav-height: 80px;
+  --transition: all 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+}
