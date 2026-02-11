@@ -1,24 +1,17 @@
 import Hero from '../Hero/Hero';
-import Completion from '../Completion/Completion';
-import Execution from '../Execution/Execution';
-import Feasibility from '../Feasibility/Feasibility';
-import SiteDiscovery from '../SiteDiscovery/SiteDiscovery';
+import Vision from '../Vision/Vision';
 
 
 const HomePage = () => {
   return (
     <main>
       <Hero />
-      <Completion />
-      <Execution />
-      <Feasibility />
-      <SiteDiscovery/>
-      
+      <Vision />
       
 
       <footer
         className="footer"
-        style={{  borderTop: '1px solid var(--border-color)' }}
+        style={{  borderTop: '0.1px solid var(--border-color)' }}
       >
         <div
           className="container"

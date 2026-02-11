@@ -1,0 +1,127 @@
+/* vision.css */
+.vision-page {
+  background: #000;
+  color: #fff;
+  font-family: 'Inter', sans-serif;
+}
+
+/* HERO SECTION */
+.vision-hero {
+  position: relative;
+  height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  /* Use a high-quality cinematic image of a city or digital architecture */
+  background-image: url("../../assets/Vision1.avif"); 
+  background-size: cover;
+  background-position: center;
+}
+
+.vision-overlay {
+  position: absolute;
+  inset: 0;
+  /* Darkens the image so text glows */
+  background: radial-gradient(circle at center, rgba(0,0,0,0.2) 0%, #000 90%);
+}
+
+.vision-content {
+  position: relative;
+  z-index: 2;
+  max-width: 1000px;
+  padding: 0 40px;
+}
+
+.vision-tagline {
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.5);
+  margin-bottom: 20px;
+  display: block;
+}
+
+.vision-title {
+  font-size: 5rem;
+  font-weight: 700;
+  letter-spacing: -3px;
+  margin-bottom: 40px;
+  line-height: 1;
+}
+
+.vision-lead {
+  font-size: 2rem;
+  font-weight: 500;
+  margin-bottom: 10px;
+  color: #fff;
+}
+
+.vision-main-text {
+  font-size: 1.4rem;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.7);
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.vision-main-text strong {
+  color: #fff;
+  font-weight: 600;
+}
+
+/* MISSION GRID SECTION */
+.vision-mission {
+  padding: 120px 60px;
+  background: #000;
+  /* ADDED: Background Color Effect */
+  position: relative;
+  background: radial-gradient(circle at 50% 50%, rgba(0, 255, 224, 0.08) 0%, #000 70%);
+}
+
+.mission-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.mission-header {
+  font-size: 2.5rem;
+  font-weight: 600;
+  margin-bottom: 80px;
+  letter-spacing: -1px;
+}
+
+.mission-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* 2x2 Grid */
+  gap: 10px;
+}
+
+.mission-card {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding-top: 30px;
+  transition: border-color 0.3s ease, background 0.3s ease, transform 0.3s ease;
+  /* ADDED: Glassmorphism base for the color effect */
+  background: rgba(255, 255, 255, 0.01);
+  padding: 40px 20px;
+}
+
+.mission-card:hover {
+  border-color: #fff;
+  /* ADDED: Color Highlight on Hover */
+  background: linear-gradient(135deg, rgba(0, 255, 224, 0.05) 0%, rgba(0, 0, 0, 0) 100%);
+  transform: translateY(-5px);
+}
+
+.mission-num {
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.4);
+  display: block;
+  margin-bottom: 15px;
+}
+
+.mission-card h3 {
+  font-size: 1.8rem;
+  font-weight: 500;
+  color: #fff;
+}
